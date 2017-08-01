@@ -13,6 +13,6 @@ If you want to have a more customized key detection system when Escape is presse
 		if(e.keyCode === 27)
 		{
 			// Do whatever you want
-			// instance.is_open() or instance.is_highest() can be useful
+			// msg.is_open() or msg.is_highest() can be useful
 		}
 	});
