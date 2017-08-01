@@ -1,1 +1,1 @@
-Welcome to the Msg wiki!
+Check the links in the sidebar.
