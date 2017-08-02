@@ -59,4 +59,4 @@ test.js
 
 Using it
 
-    msg.show_example("My Title", "My Body");
+    show_example("My Title", "My Body");
