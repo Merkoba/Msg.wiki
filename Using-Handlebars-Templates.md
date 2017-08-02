@@ -1,4 +1,4 @@
-// test.html
+test.html
 
 	<html>
 
@@ -35,7 +35,7 @@
 
 	</html>
 
-// test.js
+test.js
 
 	var example_template;
 
@@ -57,6 +57,6 @@
 		msg.show(html);
 	}
 
-// Using it
+Using it
 
     msg.show_example("My Title", "My Body");
