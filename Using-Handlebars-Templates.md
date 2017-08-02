@@ -59,4 +59,4 @@
 
 // Using it
 
-msg.show_example("My Title", "My Body");
+    msg.show_example("My Title", "My Body");
