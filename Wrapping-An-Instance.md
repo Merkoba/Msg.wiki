@@ -29,18 +29,18 @@ Simple example #2
 	
 Simple example 3
 
-	function create_blue_modal()
+	function create_blue_modal(persistent)
 	{
 		return Msg(
 		{
-			persistent: false,
+			persistent: persistent,
 			class: "blue"
 		});
 	}
 
 	function show_blue_modal(html)
 	{
-		create_blue_modal().show(html);
+		create_blue_modal(false).show(html);
 	}
 
 	show_blue_modal("Hello");
