@@ -12,7 +12,7 @@ Simple example #1
 	show_modal("Hello");
 
 
-Simple example #2
+Simple example #2 (On The Fly)
 
 	function fadeless_modal()
 	{
