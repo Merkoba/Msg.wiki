@@ -1,4 +1,4 @@
-	// Simple example #1
+Simple example #1
 
 	var msg = Msg();
 
@@ -10,7 +10,7 @@
 	show_modal("Hello");
 
 
-	// Simple example #2
+Simple example #2
 
 	function fadeless_modal()
 	{
