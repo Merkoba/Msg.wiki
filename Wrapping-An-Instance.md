@@ -1,3 +1,5 @@
+### These are some simple examples on how you can make your own functions to manage a Msg instance. #2 and #3 show some ways to create instances on the fly when you need them and destroy them on close.
+
 Simple example #1
 
 	var msg = Msg();
@@ -23,3 +25,22 @@ Simple example #2
 	}
 
 	fadeless_modal().show("Hello");
+
+	
+Simple example 3
+
+	function create_blue_modal()
+	{
+		return Msg(
+		{
+			persistent: false,
+			class: "blue"
+		});
+	}
+
+	function show_blue_modal(html)
+	{
+		create_blue_modal().show(html);
+	}
+
+	show_blue_modal("Hello");
