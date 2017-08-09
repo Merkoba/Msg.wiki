@@ -27,7 +27,7 @@ Simple example #2
 	fadeless_modal().show("Hello");
 
 	
-Simple example 3
+Simple example 3 (On The Fly)
 
 	function create_blue_modal(persistent)
 	{
