@@ -1,4 +1,4 @@
-### These are some simple examples on possible ways you can make your own functions to manage a Msg instance. #2 and #3 show some ways to create instances on the fly when you need them and destroy them on close.
+### These are some simple examples of possible ways you can make your own functions to manage a Msg instance. #2 and #3 show some ways to create instances on the fly when you need them and destroy them on close.
 
 Simple example #1
 
