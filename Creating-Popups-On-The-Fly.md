@@ -14,3 +14,5 @@
 
         msg.show(html);
     }
+
+    pop("Hello");
